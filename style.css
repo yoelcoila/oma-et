@@ -1,0 +1,68 @@
+
+canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+p {
+  margin: 0 0;
+  position: absolute;
+  font: 16px Verdana;
+  color: #eee;
+  height: 25px;
+  top: calc(100vh - 30px);
+  text-shadow: 0 0 2px white;
+}
+
+p a {
+  text-decoration: none;
+  color: #aaa;
+}
+
+span {
+  font-size: 11px;
+}
+
+p > a:first-of-type {
+  font-size: 20px;
+}
+
+body {
+  overflow: hidden;
+  background: #111;
+}
+
+/* 🎁 Botón de sorpresa */
+#surprise {
+  position: fixed;
+  bottom: 60px;
+  width: 100%;
+  text-align: center;
+  display: none;
+  z-index: 9999;
+  animation: fadeIn 2s ease forwards;
+}
+
+#btnSorpresa {
+  background: transparent;
+  border: none;
+  padding: 15px 35px;
+  font-size: 1.3em;
+  border-radius: 40px;
+  color: white;
+  font-family: "Comic Sans MS", cursive;
+  cursor: pointer;
+  box-shadow: 0 0 15px #000000;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#btnSorpresa:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px #f5d3e3;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}

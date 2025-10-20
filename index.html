@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Cumpleaños Anelita 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Botón de sorpresa -->
+  <div id="surprise">
+    <button id="btnSorpresa">🎁 Ver tu sorpresa 💖</button>
+  </div>
+
+  <canvas id="c"></canvas>
+
+  <script src="app.js"></script>
+
+  <script>
+    // Mostrar el botón después de 10 segundos
+    window.addEventListener("load", () => {
+      setTimeout(() => {
+        const surprise = document.getElementById("surprise");
+        if (surprise) {
+          surprise.style.display = "block";
+        }
+      }, 10000);
+    });
+
+    // Acción del botón
+    document.addEventListener("DOMContentLoaded", () => {
+      const btn = document.getElementById("btnSorpresa");
+      if (btn) {
+        btn.addEventListener("click", () => {
+          window.location.href = "mi-cositaa/index.html";
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>
